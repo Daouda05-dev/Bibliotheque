@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<etudiants xmlns="http://example.org/bibliotheque"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://example.org/bibliotheque bibliotheque.xsd">
+  <etudiant>
+    <matricule>ETU-000001</matricule>
+    <nom>Gueye</nom>
+    <prenom>Daouda</prenom>
+    <email>daouda.gueye@example.sn</email>
+    <filiere>Économie</filiere>
+    <niveau>L1</niveau>
+  </etudiant>
+
+  <etudiant>
+    <matricule>ETU-000002</matricule>
+    <nom>Diouf</nom>
+    <prenom>Awa</prenom>
+    <email>awa.diouf@example.sn</email>
+    <filiere>Informatique</filiere>
+    <niveau>L2</niveau>
+  </etudiant>
+
+  <etudiant>
+    <matricule>ETU-000003</matricule>
+    <nom>Fall</nom>
+    <prenom>Ousmane</prenom>
+    <email>ousmane.fall@example.sn</email>
+    <filiere>Physique</filiere>
+    <niveau>L3</niveau>
+  </etudiant>
+
+  <etudiant>
+    <matricule>ETU-000004</matricule>
+    <nom>Thiam</nom>
+    <prenom>Fatimetou</prenom>
+    <email>fatimetou.thiam@example.sn</email>
+    <filiere>Histoire</filiere>
+    <niveau>M1</niveau>
+  </etudiant>
+</etudiants>

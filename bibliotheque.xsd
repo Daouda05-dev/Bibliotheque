@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns:typ="http://example.org/types"
+           targetNamespace="http://example.org/bibliotheque"
+           xmlns="http://example.org/bibliotheque"
+           elementFormDefault="qualified" 
+           attributeFormDefault="unqualified">
+
+  <xs:import namespace="http://example.org/types" schemaLocation="types-communs.xsd"/>
+
+  <xs:element name="catalogue">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="livre" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="isbn" type="typ:ISBNType"/>
+              <xs:element name="titre" type="xs:string"/>
+              <xs:element name="auteurs">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="auteur" type="xs:string" maxOccurs="5"/>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="editeur" type="xs:string"/>
+              <xs:element name="annee" type="xs:gYear"/>
+              <xs:element name="categorie" type="xs:string"/>
+              <xs:element name="nb_exemplaires" type="xs:integer"/>
+              <xs:element name="langue" type="xs:string"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="etudiants">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="etudiant" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="matricule" type="typ:MatriculeType"/>
+              <xs:element name="nom" type="xs:string"/>
+              <xs:element name="prenom" type="xs:string"/>
+              <xs:element name="email" type="typ:EmailType"/>
+              <xs:element name="filiere" type="xs:string"/>
+              <xs:element name="niveau" type="typ:NiveauType"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="emprunts">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="emprunt" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="id" type="xs:string"/>
+              <xs:element name="matricule" type="typ:MatriculeType"/>
+              <xs:element name="isbn" type="typ:ISBNType"/>
+              <xs:element name="dateEmprunt" type="typ:DateType"/>
+              <xs:element name="dateRetour" type="typ:DateType" minOccurs="0"/>
+              <xs:element name="statut">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:enumeration value="EnCours"/>
+                    <xs:enumeration value="Retourne"/>
+                    <xs:enumeration value="EnRetard"/>
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

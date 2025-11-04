@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogue xmlns="http://example.org/bibliotheque"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://example.org/bibliotheque bibliotheque.xsd">
+  <livre>
+    <isbn>978-2-8277-0013-6</isbn>
+    <titre>Introduction à l'économie</titre>
+    <auteurs>
+      <auteur>Oumar Diop</auteur>
+    </auteurs>
+    <editeur>Presses Universitaires de Dakar</editeur>
+    <annee>2018</annee>
+    <categorie>Économie</categorie>
+    <nb_exemplaires>4</nb_exemplaires>
+    <langue>français</langue>
+  </livre>
+
+  <livre>
+    <isbn>978-0-307-26369-8</isbn>
+    <titre>Mathématiques pour économistes</titre>
+    <auteurs>
+      <auteur>Fatou Ndiaye</auteur>
+      <auteur>Alioune Sèye</auteur>
+    </auteurs>
+    <editeur>Éditions Académiques</editeur>
+    <annee>2020</annee>
+    <categorie>Mathématiques</categorie>
+    <nb_exemplaires>3</nb_exemplaires>
+    <langue>français</langue>
+  </livre>
+
+  <livre>
+    <isbn>978-1-4028-9462-6</isbn>
+    <titre>Programmation en C</titre>
+    <auteurs>
+      <auteur>Marie Fall</auteur>
+    </auteurs>
+    <editeur>TechBooks</editeur>
+    <annee>2016</annee>
+    <categorie>Informatique</categorie>
+    <nb_exemplaires>5</nb_exemplaires>
+    <langue>français</langue>
+  </livre>
+
+  <livre>
+    <isbn>978-2-1234-5678-9</isbn>
+    <titre>Histoire de l'Afrique</titre>
+    <auteurs>
+      <auteur>Boubacar Cissé</auteur>
+    </auteurs>
+    <editeur>NordSud</editeur>
+    <annee>2015</annee>
+    <categorie>Histoire</categorie>
+    <nb_exemplaires>2</nb_exemplaires>
+    <langue>français</langue>
+  </livre>
+
+  <livre>
+    <isbn>978-0-262-03384-8</isbn>
+    <titre>Physique pour débutants</titre>
+    <auteurs>
+      <auteur>Salif Kâ</auteur>
+    </auteurs>
+    <editeur>Universitaire Press</editeur>
+    <annee>2019</annee>
+    <categorie>Physique</categorie>
+    <nb_exemplaires>3</nb_exemplaires>
+    <langue>français</langue>
+  </livre>
+</catalogue>

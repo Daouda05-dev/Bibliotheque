@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://example.org/types"
+           xmlns="http://example.org/types"
+           elementFormDefault="qualified" 
+           attributeFormDefault="unqualified">
+
+  <!-- Type pour ISBN: format simple acceptant 10 ou 13 chiffres avec tirets -->
+  <xs:simpleType name="ISBNType">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="(97[89]-)?[0-9]{1,5}-[0-9]{1,7}-[0-9]{1,7}-[0-9X]"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="EmailType">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="DateType">
+    <xs:restriction base="xs:date"/>
+  </xs:simpleType>
+
+  <xs:simpleType name="MatriculeType">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="ETU-[0-9]{6}"/>
+    </xs:restriction>
+  </xs:simpleType>
+ 
+  <xs:simpleType name="NiveauType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="L1"/>
+      <xs:enumeration value="L2"/>
+      <xs:enumeration value="L3"/>
+      <xs:enumeration value="M1"/>
+      <xs:enumeration value="M2"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+</xs:schema>
